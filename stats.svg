@@ -23,16 +23,16 @@
   <g transform="translate(25, 43)">
     <rect x="0" y="18" width="26" height="2" rx="1.5" fill="#262626" class="bar" style="animation-delay: 0.00s"/>
     <rect x="34" y="18" width="26" height="2" rx="1.5" fill="#262626" class="bar" style="animation-delay: 0.12s"/>
-    <rect x="68" y="18" width="26" height="2" rx="1.5" fill="#262626" class="bar" style="animation-delay: 0.24s"/>
-    <rect x="102" y="17" width="26" height="3" rx="1.5" fill="#243b55" class="bar" style="animation-delay: 0.36s"/>
+    <rect x="68" y="17" width="26" height="3" rx="1.5" fill="#243b55" class="bar" style="animation-delay: 0.24s"/>
+    <rect x="102" y="18" width="26" height="2" rx="1.5" fill="#262626" class="bar" style="animation-delay: 0.36s"/>
     <rect x="136" y="18" width="26" height="2" rx="1.5" fill="#262626" class="bar" style="animation-delay: 0.48s"/>
-    <rect x="170" y="18" width="26" height="2" rx="1.5" fill="#262626" class="bar" style="animation-delay: 0.60s"/>
-    <rect x="204" y="17" width="26" height="3" rx="1.5" fill="#243b55" class="bar" style="animation-delay: 0.72s"/>
-    <rect x="238" y="11" width="26" height="9" rx="1.5" fill="#355d87" class="bar" style="animation-delay: 0.84s"/>
-    <rect x="272" y="18" width="26" height="2" rx="1.5" fill="#262626" class="bar" style="animation-delay: 0.96s"/>
-    <rect x="306" y="14" width="26" height="6" rx="1.5" fill="#355d87" class="bar" style="animation-delay: 1.08s"/>
-    <rect x="340" y="6" width="26" height="14" rx="1.5" fill="#4f8cc9" class="bar" style="animation-delay: 1.20s"/>
-    <rect x="374" y="0" width="26" height="20" rx="1.5" fill="#6cb6ff" class="bar current-month" style="animation-delay: 1.32s, 3.0s"/>
+    <rect x="170" y="17" width="26" height="3" rx="1.5" fill="#243b55" class="bar" style="animation-delay: 0.60s"/>
+    <rect x="204" y="11" width="26" height="9" rx="1.5" fill="#355d87" class="bar" style="animation-delay: 0.72s"/>
+    <rect x="238" y="18" width="26" height="2" rx="1.5" fill="#262626" class="bar" style="animation-delay: 0.84s"/>
+    <rect x="272" y="14" width="26" height="6" rx="1.5" fill="#355d87" class="bar" style="animation-delay: 0.96s"/>
+    <rect x="306" y="6" width="26" height="14" rx="1.5" fill="#4f8cc9" class="bar" style="animation-delay: 1.08s"/>
+    <rect x="340" y="0" width="26" height="20" rx="1.5" fill="#6cb6ff" class="bar" style="animation-delay: 1.20s"/>
+    <rect x="374" y="18" width="26" height="2" rx="1.5" fill="#262626" class="bar current-month" style="animation-delay: 1.32s, 3.0s"/>
   </g>
   <g class="stats-body">
   <g transform="translate(25, 92)">
